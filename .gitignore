@@ -1,0 +1,15 @@
+# .NET generated files
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+
+# IDE files
+.idea/
